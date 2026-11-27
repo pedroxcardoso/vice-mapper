@@ -1,0 +1,210 @@
+{
+  "versao": 1,
+  "categorias": {
+    "segredo": "#a855f7",
+    "missao": "#f97316",
+    "carro": "#22c55e",
+    "colecionavel": "#eab308",
+    "dinheiro": "#16a34a",
+    "arma": "#ef4444"
+  },
+  "pontos": [
+    {
+      "id": "ovni_port_gellhorn",
+      "nome": "Abdução por OVNI",
+      "categoria": "segredo",
+      "tags": [
+        "ovni",
+        "ufo",
+        "alien",
+        "et",
+        "abdução",
+        "feixe de luz"
+      ],
+      "regiao": "Kelly County, a leste da cidade de Port Gellhorn",
+      "x": 0.317,
+      "y": 0.318,
+      "coord_aprox": false,
+      "capitulo_min": 1,
+      "quando": "À noite",
+      "passos": [
+        "Saia de Port Gellhorn pela estrada para o leste, rumo a Kelly County, à noite.",
+        "Procure uma mulher parada dentro de um feixe de luz.",
+        "Chegue perto dela: o personagem é abduzido."
+      ],
+      "recompensa": "Troféu \"The Truth Is Out There\" e o sonho com o código da instalação.",
+      "dica": "Preste atenção no sonho depois da abdução: os riscos acima do teclado são o seu código.",
+      "proximo": "ovni_instalacao",
+      "fontes": [
+        "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+        "https://www.pushsquare.com/guides/gta-6-ufo-walkthrough"
+      ]
+    },
+    {
+      "id": "ovni_instalacao",
+      "nome": "Instalação secreta dos aliens",
+      "categoria": "missao",
+      "tags": [
+        "area 51",
+        "bunker",
+        "laboratório",
+        "código",
+        "teclado",
+        "alien"
+      ],
+      "regiao": "Ao sul de Hamlet, na ponta norte da pista de pouso (entre Gullet Marsh e Shoeless Keys)",
+      "x": 0.531,
+      "y": 0.761,
+      "coord_aprox": false,
+      "capitulo_min": 1,
+      "requer": "ovni_port_gellhorn",
+      "passos": [
+        "Faça a abdução por OVNI primeiro.",
+        "No sonho, conte os riscos acima de cada tecla: 1 risco = 1, 2 riscos = 2, etc.",
+        "O código é uma combinação de 1, 2, 3 e 4 e muda de jogador para jogador.",
+        "Saia de Hamlet pelo sul até a ponta norte da pistinha de pouso, na beira do pântano, e digite o seu código na entrada subterrânea."
+      ],
+      "recompensa": "Acesso ao laboratório e ao resgate do alien.",
+      "dica": "Esqueceu o código? Ele aparece marcado bem fraco na parede, à esquerda do teclado.",
+      "codigo_aleatorio": true,
+      "fontes": [
+        "https://space4games.com/en/games-en/gta-6-ufo-mission-dream-code-alien-lab-guide/",
+        "https://gta6bugs.com/easter-eggs/alien-facility",
+        "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ufo-alien-facility-abduction-easter-egg/"
+      ]
+    },
+    {
+      "id": "skunk_ape",
+      "nome": "Caçada ao Skunk Ape",
+      "categoria": "missao",
+      "tags": [
+        "pé grande",
+        "bigfoot",
+        "skunk ape",
+        "monstro",
+        "pântano",
+        "criptídeo"
+      ],
+      "regiao": "Estradas do pântano ao sul do Cottonmouth Lake (Grassrivers), na faixa de terra entre o lago e a Gambit Bay, logo abaixo de Hamlet",
+      "x": 0.52,
+      "y": 0.815,
+      "coord_aprox": true,
+      "capitulo_min": 1,
+      "passos": [
+        "Dirija pelas estradas de terra ao sul do Cottonmouth Lake e pare perto da estrada de terra.",
+        "Escute o rosnado e use o foco para achar o Skunk Ape comendo um cervo.",
+        "Siga ele a pé pelo mato com o foco até a efígie amarrada na árvore e inspecione."
+      ],
+      "recompensa": "Início da linha de missões do Skunk Ape (Kirk).",
+      "dica": "Vá preparado para andar a pé no pântano.",
+      "fontes": [
+        "https://gtaside.com/tips/gta6/easter-eggs/"
+      ]
+    },
+    {
+      "id": "eclipse_velozes",
+      "nome": "Eclipse verde do Velozes e Furiosos",
+      "categoria": "carro",
+      "tags": [
+        "eclipse",
+        "velozes e furiosos",
+        "brian",
+        "carro verde",
+        "carro raro"
+      ],
+      "regiao": "Vespucci Island (Rialto Islands), lado oeste da ilha, na altura da ponte",
+      "x": 0.76,
+      "y": 0.463,
+      "coord_aprox": false,
+      "capitulo_min": 1,
+      "passos": [
+        "Vá até Vespucci Island e procure a garagem com o Eclipse verde."
+      ],
+      "recompensa": "Carro raro de referência.",
+      "dica": "Guarde numa garagem sua assim que pegar.",
+      "fontes": [
+        "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+      ]
+    },
+    {
+      "id": "pennywise_haymarket",
+      "nome": "Susto do Pennywise no elevador",
+      "categoria": "segredo",
+      "tags": [
+        "pennywise",
+        "palhaço",
+        "it",
+        "terror",
+        "elevador",
+        "haymarket"
+      ],
+      "regiao": "Haymarket Building, ponta oeste de Ocean Beach, do lado da baía, de frente para a Starfish Island",
+      "x": 0.812,
+      "y": 0.48,
+      "coord_aprox": true,
+      "capitulo_min": 1,
+      "quando": "À noite, depois da meia-noite (entre 22h e 2h)",
+      "passos": [
+        "Entre pelo saguão principal do Haymarket e vire à esquerda até os elevadores.",
+        "Um elevador tem bilhete de \"Out of Order\" e um balão vermelho: chame o OUTRO.",
+        "Ele chega cheio de balões. Entre, aperte o botão do terraço e espere as portas fecharem."
+      ],
+      "recompensa": "Easter egg de terror.",
+      "dica": "Fora do horário não acontece nada: espere ou durma até 22h.",
+      "fontes": [
+        "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+      ]
+    },
+    {
+      "id": "ninho_ovos",
+      "nome": "Ninho de ovos de Páscoa na torre de rádio",
+      "categoria": "segredo",
+      "tags": [
+        "easter egg literal",
+        "ovos",
+        "ninho",
+        "torre",
+        "rádio"
+      ],
+      "regiao": "Bluegrass, sul de Vice-Dale County, logo ao norte de Hamlet: a torre de rádio/TV vermelha e branca, a mais alta do jogo",
+      "x": 0.521,
+      "y": 0.649,
+      "coord_aprox": true,
+      "capitulo_min": 1,
+      "passos": [
+        "Pule a cerca da base da torre vermelha e branca em Bluegrass.",
+        "Suba todas as escadas até o topo (5 a 8 minutos, não pare na primeira plataforma).",
+        "Pegue um ovo pintado do ninho e jogue lá de cima."
+      ],
+      "recompensa": "Cutscene do ovo caindo no para-brisa do carro de um corretor.",
+      "dica": "Não pule no final, a queda mata.",
+      "fontes": [
+        "https://businessupturn.com/technology/gaming/gta-6-easter-eggs-from-ufo-abductions-and-bigfoot-to-gta-5-references-15-hidden-secrets-players-should-explore/"
+      ]
+    },
+    {
+      "id": "barco_michael",
+      "nome": "Barco do Michael (GTA 5)",
+      "categoria": "segredo",
+      "tags": [
+        "michael",
+        "gta 5",
+        "barco",
+        "referência"
+      ],
+      "regiao": "Casa do Jason em Key Lento (a casa de palafita com deque atrás)",
+      "x": 0.575,
+      "y": 0.891,
+      "coord_aprox": true,
+      "capitulo_min": 1,
+      "passos": [
+        "Vá até o esconderijo do Jason nas Leonida Keys e olhe o jardim da frente."
+      ],
+      "recompensa": "Referência ao GTA 5.",
+      "dica": "",
+      "fontes": [
+        "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+      ]
+    }
+  ]
+}
